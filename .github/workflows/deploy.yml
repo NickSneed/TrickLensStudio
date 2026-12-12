@@ -19,9 +19,7 @@ jobs:
                   cache: 'npm'
 
             - name: Install dependencies
-              run: npm install
-              env:
-                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              run: npm ci
 
             - name: Run tests
               run: npm test
