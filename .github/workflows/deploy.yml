@@ -20,6 +20,8 @@ jobs:
 
             - name: Install dependencies
               run: npm install
+              env:
+                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
             - name: Run tests
               run: npm test
