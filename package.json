@@ -10,7 +10,6 @@
     "scripts": {
         "test": "node build/clearConsole && eslint src",
         "build": "eslint src && node build/clearConsole && rimraf dist/* --glob && webpack --mode production",
-        "deploy": "node build/confirmDeploy.js",
         "start": "node build/clearConsole && webpack serve --mode development"
     },
     "keywords": [],
