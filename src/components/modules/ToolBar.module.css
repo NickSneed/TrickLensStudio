@@ -82,8 +82,13 @@
 }
 
 .logo {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
     float: left;
     line-height: 2.5em;
+    padding: 0;
 
     @media (min-width: 1280px) {
         font-size: 1em;

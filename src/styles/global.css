@@ -54,7 +54,6 @@ body[data-theme='dark'] {
     --c-inputback: #2b2b2b;
     --c-inputoutline: #8c8c8c;
     --c-inputcolor: #cacaca;
-    display: none;
 }
 
 @font-face {

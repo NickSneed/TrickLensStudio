@@ -171,7 +171,13 @@ const ToolBar = forwardRef(
                             (S)
                         </button>
                     </div>
-                    <span className={`${styles.logo} fontBold`}>TrickLens Studio</span>
+                    <button
+                        type="button"
+                        className={`${styles.logo} fontBold`}
+                        onClick={() => window.location.reload()}
+                    >
+                        TrickLens Studio
+                    </button>
                 </div>
             </>
         );
