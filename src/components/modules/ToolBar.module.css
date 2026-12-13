@@ -87,6 +87,8 @@
     color: inherit;
     cursor: pointer;
     float: left;
+    font-family: var(--f-bold);
+    font-size: 1em;
     line-height: 2.5em;
     padding: 0;
 
