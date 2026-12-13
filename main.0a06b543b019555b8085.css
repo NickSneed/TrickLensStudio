@@ -780,6 +780,8 @@ p span.group + span.group {
     color: inherit;
     cursor: pointer;
     float: left;
+    font-family: var(--f-bold);
+    font-size: 1em;
     line-height: 2.5em;
     padding: 0;
 
@@ -918,4 +920,4 @@ p span.group + span.group {
 }
 
 
-/*# sourceMappingURL=main.57cfe0ac74a799412d52.css.map*/
+/*# sourceMappingURL=main.0a06b543b019555b8085.css.map*/
